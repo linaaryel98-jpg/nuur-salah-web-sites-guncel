@@ -27,7 +27,7 @@ Namaz, kaza, zikir, hatim ve dinî tercih kayıtları dinî inanca ilişkin bilg
 
 ### 5. Konum ve haritalar
 
-Konum; vakit, kıble veya yakındaki camiileri göstermek için kullanılır. Namaz vakitleri ve kıble için konumunuz cihazınızda hesaplanır, sunucumuza gönderilmez. Camii Bul'da, açık izninizle yaklaşık konumunuz (≈100 m) iOS'ta Apple Haritalar'a, ayrıca OpenStreetMap tabanlı Overpass hizmetlerine ve harita görüntüsü sağlayıcılarına gider; bu istekler Nuur sunucularından geçmez. Türkiye'de Diyanet vakit tablosu için konumunuzun il/ilçe bilgisi tablo hizmetine gider. Şehir seçerken yazdığınız şehir adı bir coğrafi arama hizmetine (Open-Meteo) gönderilir, konumunuz gönderilmez. Yaklaşık konum da kişisel veri olabilir; sağlayıcılar IP adresinizi görebilir ve kendi politikalarına tabidir. Cihaz konumunu vermeden şehri elle seçerek vakitleri kullanabilirsiniz. İşletim sistemi izni, farklı amaçlarla kullanım için genel izin değildir. Uygulama arka planda konum izlemez ve geçmiş konum kaydı tutmaz. Sağlayıcı listesi Atıflar sekmesindedir.
+Konum; vakit, kıble veya yakındaki camiileri göstermek için kullanılır. Namaz vakitleri ve kıble için konumunuz cihazınızda hesaplanır, sunucumuza gönderilmez. Camii Bul'da, açık izninizle yaklaşık konumunuz (≈100 m) iOS'ta Apple Haritalar'a, ayrıca OpenStreetMap tabanlı Overpass hizmetlerine ve harita görüntüsü sağlayıcılarına gider; bu istekler Nuur sunucularından geçmez. Türkiye'de Diyanet vakit tablosu için konumunuzun il/ilçe bilgisi tablo hizmetine gider. Şehir seçerken yazdığınız şehir adı cihazınızın işletim sisteminin coğrafi arama hizmetine (iOS'ta Apple Haritalar, Android'de Google) gönderilir, konumunuz gönderilmez. Yaklaşık konum da kişisel veri olabilir; sağlayıcılar IP adresinizi görebilir ve kendi politikalarına tabidir. Cihaz konumunu vermeden şehri elle seçerek vakitleri kullanabilirsiniz. İşletim sistemi izni, farklı amaçlarla kullanım için genel izin değildir. Uygulama arka planda konum izlemez ve geçmiş konum kaydı tutmaz. Sağlayıcı listesi Atıflar sekmesindedir.
 
 ### 6. Yapay zekâ, çeviri ve moderasyon
 
@@ -43,7 +43,7 @@ Uygulamada analitik, hata izleme veya reklam SDK'sı bulunmaz; kullanım istatis
 
 ### 9. Alıcılar ve uluslararası aktarım
 
-Veriler, ilgili amaçla sınırlı olarak barındırma ve kimlik doğrulama sağlayıcısı (Supabase), doğrulama kodlarını ileten e-posta gönderim sağlayıcısı (Resend), harita ve arama sağlayıcıları (Apple Haritalar, OpenStreetMap/Overpass, Open-Meteo, harita görüntüsü sağlayıcıları), Diyanet vakit tablosu hizmeti, giriş sağlayıcıları (Apple, Google) ve uygulama mağazalarıyla paylaşılabilir; kanunen gerekli hallerde yetkili kurumlara açıklama yapılabilir. Sunucu konumu: İsveç (Stokholm, AB). Türkiye dışındaki depolama veya uzaktan erişim için KVKK m.9; AB ve Birleşik Krallık için kendi aktarım kuralları ayrıca uygulanır. Standart sözleşme, yeterlilik kararı veya başka bir güvence ancak gerçekten mevcut ve ilgili akışa uygulanabilirse dayanak gösterilir; hizmeti kabul etmek düzenli yurt dışı aktarım için genel izin değildir. Uygun güvenceler hakkında bilgi için info@nuursalah.com adresine başvurabilirsiniz.
+Veriler, ilgili amaçla sınırlı olarak barındırma ve kimlik doğrulama sağlayıcısı (Supabase), doğrulama kodlarını ileten e-posta gönderim sağlayıcısı (Resend), harita ve arama sağlayıcıları (Apple Haritalar, Android'de Google, OpenStreetMap/Overpass, harita görüntüsü sağlayıcıları), Diyanet vakit tablosu hizmeti, giriş sağlayıcıları (Apple, Google) ve uygulama mağazalarıyla paylaşılabilir; kanunen gerekli hallerde yetkili kurumlara açıklama yapılabilir. Sunucu konumu: İsveç (Stokholm, AB). Türkiye dışındaki depolama veya uzaktan erişim için KVKK m.9; AB ve Birleşik Krallık için kendi aktarım kuralları ayrıca uygulanır. Standart sözleşme, yeterlilik kararı veya başka bir güvence ancak gerçekten mevcut ve ilgili akışa uygulanabilirse dayanak gösterilir; hizmeti kabul etmek düzenli yurt dışı aktarım için genel izin değildir. Uygun güvenceler hakkında bilgi için info@nuursalah.com adresine başvurabilirsiniz.
 
 ### 10. Saklama, güvenlik ve silme
 
@@ -112,7 +112,7 @@ Kampanya ve duyuru iletileri yalnızca onay vermeniz hâlinde seçtiğiniz kanal
 | Apple (Apple ile giriş, App Store, Apple Haritalar) | Giriş, abonelik, camii araması | Apple kimliği belirteci, yaklaşık konum | Apple'ın küresel altyapısı |
 | Google (Google ile giriş) | Giriş | Google kimliği belirteci | Google'ın küresel altyapısı |
 | OpenStreetMap / Overpass ve harita karoları | Camii Bul haritası ve araması | Yaklaşık konum, IP adresi | Sağlayıcıların sunucuları |
-| Open-Meteo | Şehir arama | Yazılan şehir adı | Sağlayıcının sunucuları |
+| Cihazın işletim sistemi arama hizmeti (iOS'ta Apple Haritalar, Android'de Google) | Şehir arama | Yazılan şehir adı | Sağlayıcının sunucuları |
 | Diyanet vakit tablosu | Türkiye'de resmî vakit tablosu | İlçe bilgisi | Türkiye |
 
 ## Veri Saklama ve İmha

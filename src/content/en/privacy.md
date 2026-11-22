@@ -27,7 +27,7 @@ Prayer, qada, dhikr, khatm and religious preference records can reveal informati
 
 ### 5. Location and maps
 
-Location is used to show times, qibla or nearby mosques. For prayer times and qibla your location is calculated on your device and is not sent to our servers. In Find a Mosque, with your explicit permission, your approximate location (≈100 m) goes to Apple Maps on iOS, and also to OpenStreetMap-based Overpass services and map image providers; these requests do not pass through Nuur's servers. In Türkiye, the province/district of your location goes to the table service for the Diyanet prayer-time table. When you choose a city, the city name you type is sent to a geographic search service (Open-Meteo); your location is not sent. Approximate location can also be personal data; providers may see your IP address and are subject to their own policies. You can use prayer times without giving device location by choosing a city manually. The operating system permission is not a general permission for other purposes. The app does not track location in the background and does not keep a location history. The list of providers is in the Credits tab.
+Location is used to show times, qibla or nearby mosques. For prayer times and qibla your location is calculated on your device and is not sent to our servers. In Find a Mosque, with your explicit permission, your approximate location (≈100 m) goes to Apple Maps on iOS, and also to OpenStreetMap-based Overpass services and map image providers; these requests do not pass through Nuur's servers. In Türkiye, the province/district of your location goes to the table service for the Diyanet prayer-time table. When you choose a city, the city name you type is sent to the geographic search service of your device's operating system (Apple Maps on iOS, Google on Android); your location is not sent. Approximate location can also be personal data; providers may see your IP address and are subject to their own policies. You can use prayer times without giving device location by choosing a city manually. The operating system permission is not a general permission for other purposes. The app does not track location in the background and does not keep a location history. The list of providers is in the Credits tab.
 
 ### 6. AI, translation and moderation
 
@@ -43,7 +43,7 @@ The app contains no analytics, error tracking or advertising SDK; no usage stati
 
 ### 9. Recipients and international transfers
 
-Data may be shared, limited to the relevant purpose, with the hosting and authentication provider (Supabase), the email delivery provider for verification codes (Resend), map and search providers (Apple Maps, OpenStreetMap/Overpass, Open-Meteo, map image providers), the Diyanet prayer-time table service, sign-in providers (Apple, Google) and app stores; disclosures to competent authorities may be made where required by law. Server location: Sweden (Stockholm, EU). For storage or remote access outside Türkiye, KVKK Art. 9 applies; for the EU and the UK their own transfer rules apply separately. A standard contract, adequacy decision or other safeguard is cited as a basis only if it actually exists and applies to the relevant flow; accepting the service is not a general consent for regular transfers abroad. For information on the appropriate safeguards you can apply to info@nuursalah.com.
+Data may be shared, limited to the relevant purpose, with the hosting and authentication provider (Supabase), the email delivery provider for verification codes (Resend), map and search providers (Apple Maps, Google on Android, OpenStreetMap/Overpass, map image providers), the Diyanet prayer-time table service, sign-in providers (Apple, Google) and app stores; disclosures to competent authorities may be made where required by law. Server location: Sweden (Stockholm, EU). For storage or remote access outside Türkiye, KVKK Art. 9 applies; for the EU and the UK their own transfer rules apply separately. A standard contract, adequacy decision or other safeguard is cited as a basis only if it actually exists and applies to the relevant flow; accepting the service is not a general consent for regular transfers abroad. For information on the appropriate safeguards you can apply to info@nuursalah.com.
 
 ### 10. Retention, security and deletion
 
@@ -112,7 +112,7 @@ Campaign and announcement messages are sent through the channel you choose only 
 | Apple (Sign in with Apple, App Store, Apple Maps) | Sign-in, subscription, mosque search | Apple identity token, approximate location | Apple's global infrastructure |
 | Google (Sign in with Google) | Sign-in | Google identity token | Google's global infrastructure |
 | OpenStreetMap / Overpass and map tiles | Find a Mosque map and search | Approximate location, IP address | Providers' servers |
-| Open-Meteo | City search | City name typed | Provider's servers |
+| Device operating system search service (Apple Maps on iOS, Google on Android) | City search | City name typed | Provider's servers |
 | Diyanet prayer-time table | Official table in Türkiye | District | Türkiye |
 
 ## Data Retention and Deletion
