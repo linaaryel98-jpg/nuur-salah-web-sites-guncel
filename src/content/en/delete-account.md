@@ -24,7 +24,10 @@ Where the law requires certain records to be kept, they are retained only until 
 
 ## Your subscription must be cancelled separately
 
-The Premium subscription is managed through Apple. Deleting your account does not end it automatically. If you do not want it to renew, cancel it on your iPhone under **Settings › [Your Name] › Subscriptions › Nuur Salah**.
+The Premium subscription is managed through Apple or Google Play. Deleting your account does not end it automatically. If you do not want it to renew, cancel it:
+
+- **iPhone:** Settings › [Your Name] › Subscriptions › Nuur Salah
+- **Android:** Google Play app › your profile icon › Payments & subscriptions › Subscriptions › Nuur Salah
 
 ## Why Sign in with Apple users are asked to verify again
 
@@ -37,4 +40,4 @@ Once the connection is revoked, Nuur Salah is also removed from the **Sign in wi
 
 ## If something goes wrong
 
-If you cannot complete the deletion, write to us and we will process the request on your behalf: {{supportEmail}}
+If the app is no longer installed or you cannot complete the deletion, write to us and we will process the request on your behalf. Include the email address of your account in your message: {{supportEmail}}

@@ -24,7 +24,10 @@ Yasal olarak saklanması zorunlu kayıtlar varsa, bunlar yalnızca ilgili süren
 
 ## Abonelik ayrıca iptal edilmelidir
 
-Premium aboneliği Apple üzerinden yönetilir. Hesabınızı silmek aboneliği kendiliğinden sona erdirmez. Yenilenmesini istemiyorsanız iPhone'da **Ayarlar › [Adınız] › Abonelikler › Nuur Salah** yolundan iptal edin.
+Premium aboneliği Apple veya Google Play üzerinden yönetilir. Hesabınızı silmek aboneliği kendiliğinden sona erdirmez. Yenilenmesini istemiyorsanız iptal edin:
+
+- **iPhone:** Ayarlar › [Adınız] › Abonelikler › Nuur Salah
+- **Android:** Google Play uygulaması › Profil simgeniz › Ödemeler ve abonelikler › Abonelikler › Nuur Salah
 
 ## Apple ile giriş yapanlardan neden yeniden doğrulama istenir
 
@@ -37,4 +40,4 @@ Bağlantı iptal edildikten sonra Nuur Salah, Apple kimliğinizin **Apple ile Gi
 
 ## Sorun yaşarsanız
 
-Silme işlemini tamamlayamazsanız bize yazın; talebinizi sizin adınıza işleme alalım: {{supportEmail}}
+Uygulamayı artık yüklü tutmuyorsanız ya da silme işlemini tamamlayamazsanız bize yazın; talebinizi sizin adınıza işleme alalım. Mesajınızda hesabınızın e-posta adresini belirtin: {{supportEmail}}
