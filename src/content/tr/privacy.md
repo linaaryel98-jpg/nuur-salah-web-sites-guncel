@@ -39,7 +39,7 @@ Konum; vakit, kıble veya yakındaki camiileri göstermek için kullanılır. Na
 
 ### 8. Analitik, çerez ve reklam
 
-Uygulamada analitik, hata izleme veya reklam SDK'sı bulunmaz; kullanım istatistiği toplanmaz. Web sürümünde yalnızca zorunlu tarayıcı depolaması (dil, tema, tercihler) kullanılır; isteğe bağlı ölçüm aracı yoktur. Reklam: yalnızca proje sahibinin seçtiği firmaların “Sponsorlu” içerikleri gösterilebilir; üçüncü taraf reklam ağı ve kişiselleştirilmiş takip yoktur, reklamlar dinî veya diğer hassas verilerinize göre hedeflenmez, yalnızca dil, ülke ve tarihe göre gösterilir; Premium üyelere reklam gösterilmez. Şu anda uygulamada reklam gösterilmemektedir; gösterilmeye başlanırsa bu politika önceden güncellenir. Bu modelde değişiklik olursa önceden bildirilir ve gereken izin alınır. Ticari elektronik ileti tercihinizi Profil › Hukuki Metinler › Gizlilik bölümünden değiştirebilirsiniz.
+Uygulamada üçüncü taraf analitik, hata izleme veya reklam SDK'sı bulunmaz. Hangi bölümlerin kullanıldığını anlamak için kendi sunucumuzda (Supabase) anonim kullanım ölçümü yapılır: ekran ve özellik adı, olay zamanı, uygulama sürümü, platform, dil, Premium olup olmadığınız ve cihaza özgü rastgele bir kimlik kaydedilir. Ad, e-posta, konum, yazdığınız metin ya da okuduğunuz içerik kaydedilmez; bu kimlik hesabınıza bağlanmaz, reklam kimliği değildir ve uygulamalar arası izleme için kullanılmaz. Veriler yalnızca ürünü iyileştirmek ve en çok kullanılan bölümleri öne çıkarmak için toplu olarak incelenir ve en fazla 180 gün saklanır. Profil › Hesap ve gizlilik › “Kullanım ölçümü (anonim)” anahtarıyla istediğiniz zaman kapatabilirsiniz; kapatınca bekleyen kayıtlar silinir. Web sürümünde yalnızca zorunlu tarayıcı depolaması (dil, tema, tercihler) kullanılır; isteğe bağlı ölçüm aracı yoktur. Reklam: yalnızca proje sahibinin seçtiği firmaların “Sponsorlu” içerikleri gösterilebilir; üçüncü taraf reklam ağı ve kişiselleştirilmiş takip yoktur, reklamlar dinî veya diğer hassas verilerinize göre hedeflenmez, yalnızca dil, ülke ve tarihe göre gösterilir; Premium üyelere reklam gösterilmez. Şu anda uygulamada reklam gösterilmemektedir; gösterilmeye başlanırsa bu politika önceden güncellenir. Bu modelde değişiklik olursa önceden bildirilir ve gereken izin alınır. Ticari elektronik ileti tercihinizi Profil › Hukuki Metinler › Gizlilik bölümünden değiştirebilirsiniz.
 
 ### 9. Alıcılar ve uluslararası aktarım
 
@@ -151,7 +151,7 @@ Koşulları ve izinleri hangi sürümle ve ne zaman onayladığınız, ispat iht
 
 ### 9. Güvenlik günlükleri ve yedekler
 
-Hesaplı kullanımda barındırma sağlayıcısındaki güvenlik günlükleri oluşumdan itibaren 1 gün tutulur ve süreyle otomatik silinir; hassas içerik bu günlüklere gereksiz yere alınmaz. Uygulamada analitik veya hata izleme kaydı toplanmaz. Şu anda sistem yedeği tutulmaz; yedekleme eklenirse süresi bu metinde belirtilir.
+Hesaplı kullanımda barındırma sağlayıcısındaki güvenlik günlükleri oluşumdan itibaren 1 gün tutulur ve süreyle otomatik silinir; hassas içerik bu günlüklere gereksiz yere alınmaz. Uygulamada çökme/hata izleme kaydı toplanmaz; anonim kullanım ölçümü kayıtları (app_events) en fazla 180 gün saklanır. Şu anda sistem yedeği tutulmaz; yedekleme eklenirse süresi bu metinde belirtilir.
 
 ### 10. Hesabı silme ve cihazdaki kopyalar
 

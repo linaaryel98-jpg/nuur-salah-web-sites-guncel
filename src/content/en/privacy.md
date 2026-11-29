@@ -39,7 +39,7 @@ The payment provider is the relevant store (Apple, Google, Huawei). Nuur receive
 
 ### 8. Analytics, cookies and advertising
 
-The app contains no analytics, error tracking or advertising SDK; no usage statistics are collected. The web version uses only essential browser storage (language, theme, preferences); there is no optional measurement tool. Advertising: the app may show “Sponsored” items only from companies chosen by the project owner; there is no third-party ad network or personalized tracking; ads are not targeted using religious or other sensitive data, and are shown only by language, country and date; Premium members see no ads. No ads are currently shown in the app; if they are introduced, this policy will be updated in advance. If this model changes, you will be told in advance and the necessary consent will be obtained. You can change your commercial electronic message preference under Profile › Legal Texts › Privacy.
+The app contains no third-party analytics, error tracking or advertising SDK. To understand which sections are used, anonymous usage measurement is performed on our own server (Supabase): screen and feature name, event time, app version, platform, language, whether you are Premium, and a random device-specific identifier are recorded. No name, email, location, text you type or content you read is recorded; this identifier is not linked to your account, is not an advertising ID and is not used to track you across apps. The data is reviewed only in aggregate to improve the product and surface the most-used sections, and is kept for at most 180 days. You can turn it off at any time with the “Usage statistics (anonymous)” switch under Profile › Account and privacy; turning it off deletes pending records. The web version uses only essential browser storage (language, theme, preferences); there is no optional measurement tool. Advertising: the app may show “Sponsored” items only from companies chosen by the project owner; there is no third-party ad network or personalized tracking; ads are not targeted using religious or other sensitive data, and are shown only by language, country and date; Premium members see no ads. No ads are currently shown in the app; if they are introduced, this policy will be updated in advance. If this model changes, you will be told in advance and the necessary consent will be obtained. You can change your commercial electronic message preference under Profile › Legal Texts › Privacy.
 
 ### 9. Recipients and international transfers
 
@@ -151,7 +151,7 @@ Which version of the terms and permissions you accepted and when is kept for 2 y
 
 ### 9. Security logs and backups
 
-In account use, security logs at the hosting provider are kept for 1 day from creation and deleted automatically at the end of the period; sensitive content is not unnecessarily included in these logs. No analytics or error-tracking records are collected in the app. System backups are not currently kept; if backups are added, their period will be stated in this text.
+In account use, security logs at the hosting provider are kept for 1 day from creation and deleted automatically at the end of the period; sensitive content is not unnecessarily included in these logs. No crash or error-tracking records are collected in the app; anonymous usage measurement records (app_events) are kept for at most 180 days. System backups are not currently kept; if backups are added, their period will be stated in this text.
 
 ### 10. Deleting the account and copies on the device
 
