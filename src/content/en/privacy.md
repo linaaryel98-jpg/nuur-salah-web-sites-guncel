@@ -107,7 +107,7 @@ Campaign and announcement messages are sent through the channel you choose only 
 | Recipient | Purpose | Data transferred | Location |
 |---|---|---|---|
 | Supabase (hosting and authentication) | Account, sign-in, feedback messages | Email, user ID, feedback text | Server: Stockholm, Sweden (EU) |
-| Email delivery (Resend) | Verification code emails | Email address, verification code | Providers' servers |
+| Email delivery (Resend) | Verification code emails | Email address, verification code | Sending region Ireland (EU); this does not mean that all of the provider's processing takes place only in the EU |
 | Website hosting (Vercel) | Serving nuursalah.com pages | IP address, browser information (server logs) | Providers' servers |
 | Apple (Sign in with Apple, App Store, Apple Maps) | Sign-in, subscription, mosque search | Apple identity token, approximate location | Apple's global infrastructure |
 | Google (Sign in with Google) | Sign-in | Google identity token | Google's global infrastructure |

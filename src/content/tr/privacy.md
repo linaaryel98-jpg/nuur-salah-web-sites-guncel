@@ -107,7 +107,7 @@ Kampanya ve duyuru iletileri yalnızca onay vermeniz hâlinde seçtiğiniz kanal
 | Alıcı | Amaç | Aktarılan veri | Konum |
 |---|---|---|---|
 | Supabase (barındırma ve kimlik doğrulama) | Hesap, giriş, geri bildirim mesajları | E-posta, kullanıcı kimliği, geri bildirim metni | Sunucu: İsveç/Stokholm (AB) |
-| E-posta gönderimi (Resend) | Doğrulama kodu e-postası | E-posta adresi, doğrulama kodu | Sağlayıcının sunucuları |
+| E-posta gönderimi (Resend) | Doğrulama kodu e-postası | E-posta adresi, doğrulama kodu | Gönderim bölgesi İrlanda (AB); bu, sağlayıcının tüm işlemlerinin yalnızca AB'de yapıldığı anlamına gelmez |
 | Web sitesi barındırma (Vercel) | nuursalah.com sayfalarını sunma | IP adresi, tarayıcı bilgisi (sunucu kayıtları) | Sağlayıcının sunucuları |
 | Apple (Apple ile giriş, App Store, Apple Haritalar) | Giriş, abonelik, camii araması | Apple kimliği belirteci, yaklaşık konum | Apple'ın küresel altyapısı |
 | Google (Google ile giriş) | Giriş | Google kimliği belirteci | Google'ın küresel altyapısı |
