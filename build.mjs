@@ -651,6 +651,18 @@ ${config.locales.map((l) => `    <xhtml:link rel="alternate" hreflang="${l.code}
 );
 await write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
 
+// Cloudflare (Workers Static Assets) için _headers: vercel.json başlıklarından üretilir (tek kaynak; Vercel'de yok sayılır).
+{
+  const vercel = JSON.parse(await readFile(join(root, 'vercel.json'), 'utf8'));
+  const toPattern = (source) => source.replace(/\(\.\*\)/g, '*');
+  const blocks = (vercel.headers || []).map(
+    (rule) => `${toPattern(rule.source)}\n${rule.headers.map((h) => `  ${h.key}: ${h.value}`).join('\n')}`
+  );
+  // Test adresi (*.workers.dev) arama motorlarına kapalı; asıl alan adı (nuursalah.com) etkilenmez.
+  blocks.push('https://*.workers.dev/*\n  X-Robots-Tag: noindex');
+  await write('_headers', blocks.join('\n\n') + '\n');
+}
+
 // Doldurulmamış yer tutucuları bildir.
 const pending = Object.entries({
   appStoreLink: config.appStoreLink,

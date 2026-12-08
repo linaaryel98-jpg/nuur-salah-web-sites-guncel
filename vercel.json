@@ -36,5 +36,10 @@
         }
       ]
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "cloudflare-workers-test": false
+    }
+  }
 }

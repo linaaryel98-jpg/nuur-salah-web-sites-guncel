@@ -1,0 +1,14 @@
+{
+  // Cloudflare Workers Static Assets: yalnızca statik site (Worker betiği yok).
+  // "name", Cloudflare panelindeki proje adıyla AYNI olmalıdır (Workers Builds bunu doğrular).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nuur-salah-web",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    // /gizlilik/ -> /gizlilik (308); /gizlilik/index.html ve /gizlilik.html de eğik çizgisiz adrese yönlenir.
+    "html_handling": "drop-trailing-slash",
+    // Bulunamayan yol için en yakın 404.html (/en/404.html, /404.html) 404 koduyla döner.
+    "not_found_handling": "404-page"
+  }
+}
