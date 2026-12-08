@@ -4,7 +4,8 @@
     "privacy": "gizlilik",
     "terms": "kosullar",
     "support": "destek",
-    "deleteAccount": "hesap-silme"
+    "deleteAccount": "hesap-silme",
+    "openData": "acik-veri"
   },
   "common": {
     "skip": "İçeriğe geç",
@@ -202,6 +203,7 @@
     "terms": "Kullanım koşulları",
     "support": "Destek",
     "deleteAccount": "Hesap silme",
+    "openData": "Açık cami verisi",
     "contact": "İletişim",
     "socialLabel": "Sosyal medya",
     "appTitle": "Uygulama",

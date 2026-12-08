@@ -29,8 +29,8 @@ for (const l of config.locales) {
   strings[l.code] = JSON.parse(await readFile(join(src, 'locales', `${l.code}.json`), 'utf8'));
 }
 
-const PAGES = ['home', 'privacy', 'terms', 'support', 'deleteAccount'];
-const CONTENT_FILE = { privacy: 'privacy.md', terms: 'terms.md', deleteAccount: 'delete-account.md' };
+const PAGES = ['home', 'privacy', 'terms', 'support', 'deleteAccount', 'openData'];
+const CONTENT_FILE = { privacy: 'privacy.md', terms: 'terms.md', deleteAccount: 'delete-account.md', openData: 'open-data.md' };
 
 const urlFor = (code, page) =>
   page === 'home' ? prefix(code) || '/' : `${prefix(code)}/${strings[code].slugs[page]}`;
@@ -239,6 +239,7 @@ function footer(code, page) {
         ${link('privacy', t.footer.privacy)}
         ${link('terms', t.footer.terms)}
         ${link('deleteAccount', t.footer.deleteAccount)}
+        ${link('openData', t.footer.openData)}
       </ul>
     </nav>
     <div>

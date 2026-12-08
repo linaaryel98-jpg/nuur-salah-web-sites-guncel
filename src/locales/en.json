@@ -4,7 +4,8 @@
     "privacy": "privacy",
     "terms": "terms",
     "support": "support",
-    "deleteAccount": "delete-account"
+    "deleteAccount": "delete-account",
+    "openData": "open-data"
   },
   "common": {
     "skip": "Skip to content",
@@ -202,6 +203,7 @@
     "terms": "Terms of use",
     "support": "Support",
     "deleteAccount": "Account deletion",
+    "openData": "Open mosque data",
     "contact": "Contact",
     "socialLabel": "Social media",
     "appTitle": "App",
