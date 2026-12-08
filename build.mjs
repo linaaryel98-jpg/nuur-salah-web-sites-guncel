@@ -659,7 +659,7 @@ await write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.x
     (rule) => `${toPattern(rule.source)}\n${rule.headers.map((h) => `  ${h.key}: ${h.value}`).join('\n')}`
   );
   // Test adresi (*.workers.dev) arama motorlarına kapalı; asıl alan adı (nuursalah.com) etkilenmez.
-  blocks.push('https://*.workers.dev/*\n  X-Robots-Tag: noindex');
+  blocks.push('https://:worker.:account.workers.dev/*\n  X-Robots-Tag: noindex');
   await write('_headers', blocks.join('\n\n') + '\n');
 }
 
