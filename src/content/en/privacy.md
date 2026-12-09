@@ -147,7 +147,7 @@ Kept for 24 months; basis: proof and limitation periods in case of a dispute fro
 
 ### 8. Consent records
 
-Which version of the terms and permissions you accepted and when is kept for 2 years after the account is deleted (proof and limitation periods; legitimate interest) appropriate to the need for proof; not the content but only the necessary evidence is kept, in a limited way.
+The date you accepted the terms and your permission choices (commercial messages, anonymous measurement) are stored only on your device; no consent record is kept on Nuur's servers and no version information is recorded. The date you accepted the terms is deleted from the device when you delete your account; permission choices are device settings, are changed under Profile, and disappear when you delete the app. If sending commercial messages begins, this section will be updated in advance for the record of your consent.
 
 ### 9. Security logs and backups
 

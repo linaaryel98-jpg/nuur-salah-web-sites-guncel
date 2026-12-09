@@ -147,7 +147,7 @@ Başvurunun kapanışından itibaren 24 ay; dayanak: olası uyuşmazlıkta ispat
 
 ### 8. Onay kayıtları
 
-Koşulları ve izinleri hangi sürümle ve ne zaman onayladığınız, ispat ihtiyacına uygun hesabın silinmesinden itibaren 2 yıl (ispat ve zamanaşımı; meşru menfaat) boyunca saklanır; içerik değil, yalnızca gerekli kanıt sınırlı olarak tutulur.
+Koşulları kabul ettiğiniz tarih ile ticari ileti ve anonim ölçüm izin tercihleriniz yalnızca cihazınızda saklanır; Nuur sunucularında onay kaydı tutulmaz ve sürüm bilgisi kaydedilmez. Koşulların kabul tarihi hesabınızı sildiğinizde cihazdan silinir; izin tercihleri cihaz ayarıdır, Profil'den değiştirilir ve uygulamayı silmenizle kalkar. Ticari ileti göndermeye başlanırsa onay kaydı için bu bölüm önceden güncellenir.
 
 ### 9. Güvenlik günlükleri ve yedekler
 
