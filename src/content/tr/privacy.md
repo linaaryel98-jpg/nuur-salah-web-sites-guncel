@@ -1,7 +1,7 @@
 ---
 title: Gizlilik politikası
 description: Nuur Salah uygulamasının kişisel verileri nasıl işlediğini açıklar.
-updated: 2026-11-26
+updated: 2026-12-09
 draft: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: How the Nuur Salah app processes personal data.
-updated: 2026-11-26
+updated: 2026-12-09
 draft: false
 ---
 
