@@ -15,7 +15,7 @@ export default {
   copyright: '© 2026 Ömer Yolcu',
 
   // Mağaza bağlantıları — örn. 'https://apps.apple.com/app/id0000000000'
-  appStoreLink: '[APP_STORE_LINK]',
+  appStoreLink: 'https://apps.apple.com/app/id6822242493',
   googlePlayLink: '[GOOGLE_PLAY_LINK]',
 
   // Destek e-postası — örn. 'destek@nuursalah.com'
