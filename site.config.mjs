@@ -24,9 +24,9 @@ export default {
   // Sosyal hesaplar — tam adres, örn. 'https://instagram.com/nuursalah'.
   // Yer tutucu kaldıkça ikon alt bilgide gösterilmez (boş hesaba bağlantı verilmez).
   social: {
-    instagram: '[INSTAGRAM]',
+    instagram: 'https://www.instagram.com/nuursallah/',
     tiktok: '[TIKTOK]',
-    facebook: '[FACEBOOK]',
+    facebook: 'https://www.facebook.com/profile.php?id=61597088024128',
   },
 
   // QR kod görselleri — örn. '/assets/img/qr-app-store.svg'

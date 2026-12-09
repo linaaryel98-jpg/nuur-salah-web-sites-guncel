@@ -51,13 +51,20 @@ Hepsi tek dosyada: **`site.config.mjs`**. Köşeli parantezli değeri gerçek de
 
 | Yer tutucu | Ayar | Doldurulmadan önce | Doldurulunca |
 |---|---|---|---|
-| `[APP_STORE_LINK]` | `appStoreLink` | Rozet tıklanamaz, "Yakında" etiketi | Rozet mağazaya bağlanır |
+| `[APP_STORE_LINK]` | `appStoreLink` | Rozet tıklanamaz, "Yakında" etiketi; indirme bölümünde "App Store’da yakında" metni (`download.intro`); ana sayfadaki iPhone kartı "Yakında" | Rozet mağazaya bağlanır (yeni sekme); iPhone kartı "İndir / Download" olur; indirme bölümü yayın sonrası metne geçer (`download.introLive`) |
 | `[GOOGLE_PLAY_LINK]` | `googlePlayLink` | "Yakında" | Rozet mağazaya bağlanır |
 | `[DESTEK_EPOSTA]` | `supportEmail` | Metinde yer tutucu olarak görünür | Destek, hesap silme ve alt bilgide e-posta bağlantısı |
-| `[INSTAGRAM]` `[TIKTOK]` `[FACEBOOK]` | `social.*` | İkon **gösterilmez** (boş hesaba bağlantı verilmez) | Alt bilgide ikon görünür |
+| `[INSTAGRAM]` `[TIKTOK]` `[FACEBOOK]` | `social.*` | İkon **gösterilmez** (boş hesaba bağlantı verilmez) | Alt bilgide ikon, ana sayfada "Bizi takip edin" bölümü görünür. **Instagram ve Facebook doldurulmuştur** (resmî hesaplar); TikTok yer tutucu kaldığı için gösterilmez |
 | `[QR_APP_STORE]` `[QR_GOOGLE_PLAY]` | `qrAppStore`, `qrGooglePlay` | Kesik çizgili "Yakında" kutusu | QR görseli (dosyayı `src/assets/img/` içine koyup yolunu yazın, örn. `/assets/img/qr-app-store.svg`) |
 
 Yayına çıkmadan önce `[DESTEK_EPOSTA]` mutlaka doldurulmalıdır; diğerleri "Yakında" durumunda yayınlanabilir.
+
+### App Store yayınlandıktan sonra
+
+1. App Store Connect'ten uygulamanın herkese açık adresini alın (örn. `https://apps.apple.com/app/id1234567890`).
+2. `site.config.mjs` içinde `appStoreLink` değerini bu adresle değiştirin (başka dosya değişmez).
+3. `npm run build` ile derleyin. Rozet bağlantıya dönüşür, ana sayfadaki iPhone kartı "İndir" olur ve indirme bölümü yayın sonrası metni gösterir. Yayın öncesi ve sonrası metinleri `src/locales/*.json › download.intro` ve `download.introLive` içindedir.
+4. İsterseniz `qrAppStore` için QR görselini ekleyin (yukarıdaki tablo).
 
 ## Sonradan verilecek görseller
 

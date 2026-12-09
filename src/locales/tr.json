@@ -191,10 +191,20 @@
   "download": {
     "title": "Nuur Salah'ı indirin",
     "intro": "iOS sürümü App Store’da yakında. Android sürümü için hazırlıklarımız sürüyor.",
+    "introLive": "iPhone ve Apple Watch sürümü App Store’da. Android sürümü için hazırlıklarımız sürüyor.",
     "iosTitle": "iPhone ve Apple Watch",
+    "iosText": "App Store sürümü yayına hazırlanıyor.",
+    "iosTextLive": "App Store’dan indirebilirsiniz.",
     "androidTitle": "Android",
     "androidText": "Google Play sürümü hazırlık aşamasında.",
     "eyebrow": "İndirin"
+  },
+  "follow": {
+    "eyebrow": "Topluluk",
+    "title": "Bizi takip edin",
+    "text": "Yeni özellikler, duyurular ve güzel paylaşımlar için resmî hesaplarımızı takip edin.",
+    "facebookNote": "Resmî sayfamız",
+    "listLabel": "Resmî sosyal medya hesapları"
   },
   "footer": {
     "tagline": "Günlük ibadet için sade bir yardımcı.",

@@ -162,6 +162,39 @@ function socialList(t) {
   return items ? `<ul class="social" aria-label="${esc(t.footer.socialLabel)}">${items}</ul>` : '';
 }
 
+// Ana sayfadaki sade "Bizi takip edin" bölümü: yalnızca doldurulmuş (gerçek) hesaplar için görünür; hiçbiri yoksa bölüm hiç çıkmaz.
+function followSection(t) {
+  const handle = (url) => {
+    try {
+      const seg = new URL(url).pathname.split('/').filter(Boolean);
+      return seg.length === 1 && seg[0] !== 'profile.php' ? `@${seg[0]}` : '';
+    } catch {
+      return '';
+    }
+  };
+  const items = [
+    ['instagram', 'Instagram', handle(config.social.instagram)],
+    ['facebook', 'Facebook', t.follow.facebookNote],
+  ]
+    .filter(([k]) => isSet(config.social[k]))
+    .map(
+      ([k, name, note]) =>
+        `<li><a class="follow-link" href="${esc(config.social[k])}" ${externalAttrs} aria-label="${name} (${esc(t.common.newTab)})">${ICONS[k]}<span class="follow-text"><strong>${name}</strong>${note ? `<small>${esc(note)}</small>` : ''}</span></a></li>`
+    )
+    .join('');
+  if (!items) return '';
+  return `<section class="section follow" id="takip" aria-labelledby="takip-baslik">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">${esc(t.follow.eyebrow)}</p>
+      <h2 id="takip-baslik">${esc(t.follow.title)}</h2>
+      <p>${esc(t.follow.text)}</p>
+    </header>
+    <ul class="follow-links" aria-label="${esc(t.follow.listLabel)}">${items}</ul>
+  </div>
+</section>`;
+}
+
 function appMark(size = 40) {
   return isSet(config.appIcon)
     ? `<span class="app-icon"><img src="${esc(config.appIcon)}" alt="" width="1254" height="1254" decoding="async"></span>`
@@ -388,7 +421,7 @@ function homePage(code) {
     </div>
     <div class="hero-product hero-devices" data-device-preview data-preview-language="${code}">
 
-      <div class="device-preview device-iphone">${previewPhone(code)}<a class="device-store" href="${isSet(config.appStoreLink) ? esc(config.appStoreLink) : '#indir'}"${isSet(config.appStoreLink) ? externalAttrs : ''}><img class="store-symbol appstore-symbol" src="/assets/img/stores/app-store-user.jpg" width="148" height="148" alt="" decoding="async"><span><strong>App Store</strong><small>${isSet(config.appStoreLink) ? (code === 'tr' ? 'İndir' : 'Download') : (code === 'tr' ? 'Yakında' : 'Coming soon')}</small></span></a></div>
+      <div class="device-preview device-iphone">${previewPhone(code)}<a class="device-store" href="${isSet(config.appStoreLink) ? esc(config.appStoreLink) : '#indir'}"${isSet(config.appStoreLink) ? ' ' + externalAttrs : ''}><img class="store-symbol appstore-symbol" src="/assets/img/stores/app-store-user.jpg" width="148" height="148" alt="" decoding="async"><span><strong>App Store</strong><small>${isSet(config.appStoreLink) ? (code === 'tr' ? 'İndir' : 'Download') : (code === 'tr' ? 'Yakında' : 'Coming soon')}</small></span></a></div>
       <div class="device-preview device-samsung">${previewPhone(code)}<div class="device-store device-store-soon"><img class="store-symbol googleplay-symbol" src="/assets/img/stores/google-play-user.png" width="158" height="148" alt="" decoding="async"><span><strong>Google Play</strong><small>${code === 'tr' ? 'Yakında' : 'Coming soon'}</small></span></div></div>
     </div>
   </div>
@@ -455,11 +488,12 @@ ${shots}
     <header class="section-head">
       <p class="eyebrow">${esc(t.download.eyebrow)}</p>
       <h2 id="indir-baslik">${esc(t.download.title)}</h2>
-      <p>${esc(t.download.intro)}</p>
+      <p>${esc(isSet(config.appStoreLink) ? t.download.introLive : t.download.intro)}</p>
     </header>
     <div class="stores">
       <div class="store">
         <h3>${esc(t.download.iosTitle)}</h3>
+        <p>${esc(isSet(config.appStoreLink) ? t.download.iosTextLive : t.download.iosText)}</p>
         <div class="store-row">${storeBadge(t, 'apple')}${qrBox(t, 'apple')}</div>
       </div>
       <div class="store">
@@ -470,6 +504,7 @@ ${shots}
     </div>
   </div>
 </section>
+${followSection(t)}
 <section class="section contact-section"><div class="wrap"><h2>${esc(t.showcase.contactTitle)}</h2>
 <p>${esc(t.showcase.contactText)}</p><a class="button button-gold" href="mailto:${esc(config.supportEmail)}">${ICONS.mail}${esc(t.showcase.contactButton)}</a>
 </div></section>`;

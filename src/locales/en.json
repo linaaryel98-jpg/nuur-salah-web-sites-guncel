@@ -191,10 +191,20 @@
   "download": {
     "title": "Get Nuur Salah",
     "intro": "Coming soon to the App Store. Our Android version is also in preparation.",
+    "introLive": "Available on the App Store for iPhone and Apple Watch. Our Android version is in preparation.",
     "iosTitle": "iPhone and Apple Watch",
+    "iosText": "The App Store version is being prepared.",
+    "iosTextLive": "Available on the App Store.",
     "androidTitle": "Android",
     "androidText": "The Google Play version is being prepared.",
     "eyebrow": "Download"
+  },
+  "follow": {
+    "eyebrow": "Community",
+    "title": "Follow us",
+    "text": "Follow our official accounts for new features, announcements and beautiful posts.",
+    "facebookNote": "Our official page",
+    "listLabel": "Official social media accounts"
   },
   "footer": {
     "tagline": "A simple companion for daily worship.",
