@@ -1533,7 +1533,7 @@ body {transition:background-color .22s ease,color .22s ease;}
 
 
 /* Onaylanan gerçekçi ikonlar: özgün transparan görselden dört bölge. */
-.realistic-topbar-icon {display:block;inline-size:40px;block-size:40px;flex:none;background-image:url('/assets/img/topbar/realistic-icons-v1.png');background-size:200% 200%;background-repeat:no-repeat;animation:none!important;transition:none!important;}
+.realistic-topbar-icon {display:block;inline-size:40px;block-size:40px;flex:none;background-image:url('/assets/img/topbar/realistic-icons-v1.webp');background-size:200% 200%;background-repeat:no-repeat;animation:none!important;transition:none!important;}
 .realistic-topbar-clock {background-position:0 0;}
 .realistic-topbar-bell {background-position:100% 0;}
 .realistic-topbar-compass {background-position:0 100%;}
@@ -1545,7 +1545,7 @@ body {transition:background-color .22s ease,color .22s ease;}
 
 /* Her ikonun gerçek sınırı ayrı: komşu görsel sızıntısı yok, tam çözünürlük. */
 .realistic-topbar-icon {background-image:none;position:relative;--icon-size:44px;inline-size:var(--icon-size);block-size:var(--icon-size);}
-.realistic-topbar-icon::before {content:"";position:absolute;inset-inline-start:50%;inset-block-start:50%;transform:translate(-50%,-50%);background-image:url("/assets/img/topbar/realistic-icons-v1.png");background-repeat:no-repeat;}
+.realistic-topbar-icon::before {content:"";position:absolute;inset-inline-start:50%;inset-block-start:50%;transform:translate(-50%,-50%);background-image:url("/assets/img/topbar/realistic-icons-v1.webp");background-repeat:no-repeat;}
 .realistic-topbar-clock::before {inline-size:calc(var(--icon-size) * 0.9841270);block-size:calc(var(--icon-size) * 1.0000000);background-size:calc(var(--icon-size) * 2.5357143) calc(var(--icon-size) * 2.4404762);background-position:calc(var(--icon-size) * -0.1686508) calc(var(--icon-size) * -0.2043651);}
 .realistic-topbar-bell::before {inline-size:calc(var(--icon-size) * 0.4195122);block-size:calc(var(--icon-size) * 1.0000000);background-size:calc(var(--icon-size) * 2.0780488) calc(var(--icon-size) * 2.0000000);background-position:calc(var(--icon-size) * -1.3382114) calc(var(--icon-size) * -0.0146341);}
 .realistic-topbar-compass::before {inline-size:calc(var(--icon-size) * 0.8589744);block-size:calc(var(--icon-size) * 1.0000000);background-size:calc(var(--icon-size) * 2.3406593) calc(var(--icon-size) * 2.2527473);background-position:calc(var(--icon-size) * -0.1813187) calc(var(--icon-size) * -1.1978022);}
@@ -1557,7 +1557,7 @@ body {transition:background-color .22s ease,color .22s ease;}
 .brand .app-icon {position:relative;display:block;inline-size:44px;block-size:44px;border-radius:24%;overflow:hidden;flex:none;box-shadow:0 2px 8px #0002;}
 .brand .app-icon img {position:absolute;max-inline-size:none;inline-size:118.5%;block-size:118.5%;inset-inline-start:-9.25%;inset-block-start:-8.2%;object-fit:cover;}
 .site-footer .brand .app-icon {inline-size:40px;block-size:40px;}
-.language-world {display:block;inline-size:40px;block-size:40px;flex:none;background:url('/assets/img/topbar/language-world-v1.png') center / contain no-repeat;}
+.language-world {display:block;inline-size:40px;block-size:40px;flex:none;background:url('/assets/img/topbar/language-world-v1.webp') center / contain no-repeat;}
 .lang summary {gap:.55rem;}
 @media(max-width:35.99rem){.brand .app-icon{inline-size:36px;block-size:36px}.language-world{inline-size:32px;block-size:32px}}
 

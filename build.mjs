@@ -197,7 +197,7 @@ function followSection(t) {
 
 function appMark(size = 40) {
   return isSet(config.appIcon)
-    ? `<span class="app-icon"><img src="${esc(config.appIcon)}" alt="" width="1254" height="1254" decoding="async"></span>`
+    ? `<span class="app-icon"><img src="${esc(config.appIcon)}" alt="" width="144" height="144" decoding="async"></span>`
     : logoMark(size);
 }
 function appGlyph(key) {
@@ -358,16 +358,46 @@ ${footer(code, page)}
 
 /* ---------- sayfalar ---------- */
 
+// The static screen variants retain the dimensions of the original capture.
+const captureSizes = {
+  'quran': [1290, 2796],
+  'guides': [1290, 2796],
+  'prayer-istanbul': [852, 1846],
+  'qibla-istanbul': [852, 1846],
+  'tasbih': [1290, 2796],
+  'widget-day': [759, 2072],
+  'widget-night': [852, 1846],
+  'theme-day': [1290, 2796],
+  'theme-night-v2': [852, 1846],
+};
+
+function captureSources(src) {
+  const match = /^\/assets\/img\/screens\/gallery\/([a-z0-9-]+)\.png$/.exec(src);
+  const dimensions = match && Object.hasOwn(captureSizes, match[1]) && captureSizes[match[1]];
+  if (!dimensions) return null;
+  const [width, height] = dimensions;
+  const base = src.slice(0, -4);
+  const srcset = [480, 720, Math.min(width, 960)].map(size => `${base}-${size}.webp ${size}w`).join(', ');
+  return { src: `${base}-720.webp`, srcset, width, height };
+}
+
+function captureImage(capture, caption, sizes) {
+  return `<img src="${esc(capture.src)}" srcset="${esc(capture.srcset)}" sizes="${sizes}" alt="${esc(caption)}" width="${capture.width}" height="${capture.height}" loading="lazy" decoding="async">`;
+}
+
 function productScreen(t, key, caption, eager = false) {
   const src = config.productScreens?.[key];
   const watch = key === 'watch';
   const hero = key === 'hero';
   const animated = hero && isSet(src) && /\.gif(?:$|\?)/i.test(src) && isSet(config.productScreens.heroPoster);
   const poster = config.productScreens.heroPoster;
+  const capture = ['day', 'night'].includes(key) && isSet(src) && captureSources(src);
   const image = isSet(src)
     ? (animated
       ? `<picture><source media="(prefers-reduced-motion: reduce)" srcset="${esc(poster)}"><img class="hero-language-animation" src="${esc(src)}" data-animated="${esc(src)}" data-poster="${esc(poster)}" alt="${esc(t.hero.imageAlt)}" width="780" height="1585" fetchpriority="high" decoding="async"><div class="phone-language-flags" aria-label="Türkçe, English, Deutsch, Français, العربية, 日本語"><span>🇹🇷</span><span>🇬🇧</span><span>🇩🇪</span><span>🇫🇷</span><span>🇸🇦</span><span>🇯🇵</span></div></picture>`
-      : `<img src="${esc(src)}" alt="${esc(caption)}" width="${watch ? 396 : 390}" height="${watch ? 484 : 844}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`)
+      : capture
+        ? captureImage(capture, caption, 'auto, (max-width: 560px) 42vw, 294px')
+        : `<img src="${esc(src)}" alt="${esc(caption)}" width="${watch ? 396 : 390}" height="${watch ? 484 : 844}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`)
     : `<div class="screen-pending">${logoMark(48)}<span>${esc(t.showcase.pending)}</span></div>`;
   return `<figure class="product-screen product-screen-${key}">
     <div class="product-frame${watch ? ' watch-frame' : ''}">${['day','night'].includes(key) ? '<span class="gallery-island" aria-hidden="true"></span>' : ''}${animated ? `<span class="iphone-island" aria-hidden="true"></span><span class="iphone-home" aria-hidden="true"></span>` : ''}${image}${animated ? `<button class="hero-animation-toggle" type="button" aria-label="${esc(t.hero.pause)}" aria-pressed="false" data-pause-label="${esc(t.hero.pause)}" data-play-label="${esc(t.hero.play)}"><span aria-hidden="true"></span></button>` : ''}</div>
@@ -379,7 +409,7 @@ function homePage(code) {
   const t = strings[code];
   const home = urlFor(code, 'home');
 
-  const sprite = (atlas, box, cls) => `<svg class="${cls}" viewBox="${box}" fill="none" aria-hidden="true" focusable="false"><image href="/assets/img/features/bento/${atlas}-reference.png" width="1586" height="992"/></svg>`;
+  const sprite = (atlas, box, cls) => `<svg class="${cls}" viewBox="${box}" fill="none" aria-hidden="true" focusable="false"><image href="/assets/img/features/bento/${atlas}-reference.webp" width="1586" height="992"/></svg>`;
   const icons = {
     clock: ['showcase', '90 227 84 84'], book: ['list', '76 473 82 82'],
     compass: ['showcase', '70 581 70 70'], bell: ['icon-grid', '464 280 123 123'],
@@ -391,13 +421,21 @@ function homePage(code) {
   const features = ['clock','book','compass','bell','beads','steps','kaaba','mosque'].map(key => {
     const f=t.features.items.find(item=>item.icon===key);
     const icon=icons[key];
-    return `<li class="feature bento-feature bento-${key}" id="feature-${key}"><a class="bento-card" href="#${target[key] || 'ekranlar'}">${['beads','steps'].includes(key) ? `<img class="bento-cutout bento-cutout-${key}" src="/assets/img/features/bento/${key}-cutout.png" alt="" width="1024" height="1024" loading="lazy" decoding="async">` : art[key] ? sprite('showcase',art[key],`bento-art bento-art-${key}`) : ''}<span class="bento-icon">${sprite(icon[0],icon[1],'bento-icon-image')}</span><div class="feature-body"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div><span class="bento-arrow" aria-hidden="true">${ICONS.arrow}</span></a></li>`;
+    return `<li class="feature bento-feature bento-${key}" id="feature-${key}"><a class="bento-card" href="#${target[key] || 'ekranlar'}">${['beads','steps'].includes(key) ? `<img class="bento-cutout bento-cutout-${key}" src="/assets/img/features/bento/${key}-cutout.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async">` : art[key] ? sprite('showcase',art[key],`bento-art bento-art-${key}`) : ''}<span class="bento-icon">${sprite(icon[0],icon[1],'bento-icon-image')}</span><div class="feature-body"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div><span class="bento-arrow" aria-hidden="true">${ICONS.arrow}</span></a></li>`;
   }).join('\n');
-  const plannedFeatures = t.features.planned.items.map(item => `<li class="feature bento-feature bento-added bento-${esc(item.key)}" id="feature-${esc(item.key)}"><article class="bento-card"><img class="bento-added-art" src="/assets/img/features/bento/${esc(item.key)}-art.png" alt="" width="1024" height="1024" loading="lazy" decoding="async"><div class="feature-body"><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div></article></li>`).join('');
+  const convertedArt = new Set(['widgets', 'stories', 'sirah', 'friday']);
+  const plannedFeatures = t.features.planned.items.map(item => `<li class="feature bento-feature bento-added bento-${esc(item.key)}" id="feature-${esc(item.key)}"><article class="bento-card"><img class="bento-added-art" src="/assets/img/features/bento/${esc(item.key)}-art.${convertedArt.has(item.key) ? 'webp' : 'png'}" alt="" width="1024" height="1024" loading="lazy" decoding="async"><div class="feature-body"><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div></article></li>`).join('');
+  const prayerPoster = captureSources('/assets/img/screens/gallery/prayer-istanbul.png');
   const renderShotFigure = (s) => {
       const caption = t.screens.items[s.key] || s.key;
+      const sizes = 'auto, (max-width: 560px) 230px, 278px';
+      const capture = isSet(s.src) && captureSources(s.src);
       const screen = isSet(s.src)
-        ? (s.key === 'prayer' ? `<picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/img/screens/gallery/prayer-istanbul.png"><img src="${esc(s.src)}" alt="${esc(caption)}" width="1290" height="2796" loading="lazy" decoding="async"></picture>` : `<img src="${esc(s.src)}" alt="${esc(caption)}" width="1290" height="2796" loading="lazy" decoding="async">`)
+        ? (s.key === 'prayer'
+          ? `<picture><source media="(prefers-reduced-motion: reduce)" srcset="${esc(prayerPoster.srcset)}" sizes="${sizes}"><img src="${esc(s.src)}" alt="${esc(caption)}" width="1290" height="2796" loading="lazy" decoding="async"></picture>`
+          : capture
+            ? captureImage(capture, caption, sizes)
+            : `<img src="${esc(s.src)}" alt="${esc(caption)}" width="1290" height="2796" loading="lazy" decoding="async">`)
         : `<div class="phone-empty">${logoMark(44)}<span>${esc(t.screens.placeholder)}</span></div>`;
       return `<figure class="phone gallery-iphone${s.key.startsWith('widget-') ? ' gallery-widget' : ''}"><div class="phone-frame"><span class="gallery-island" aria-hidden="true"></span>${screen}<span class="gallery-home" aria-hidden="true"></span></div><figcaption>${esc(caption)}</figcaption></figure>`;
     };
@@ -421,7 +459,7 @@ function homePage(code) {
     </div>
     <div class="hero-product hero-devices" data-device-preview data-preview-language="${code}">
 
-      <div class="device-preview device-iphone">${previewPhone(code)}<a class="device-store" href="${isSet(config.appStoreLink) ? esc(config.appStoreLink) : '#indir'}"${isSet(config.appStoreLink) ? ' ' + externalAttrs : ''}><img class="store-symbol appstore-symbol" src="/assets/img/stores/app-store-user.jpg" width="148" height="148" alt="" decoding="async"><span><strong>App Store</strong><small>${isSet(config.appStoreLink) ? (code === 'tr' ? 'İndir' : 'Download') : (code === 'tr' ? 'Yakında' : 'Coming soon')}</small></span></a></div>
+      <div class="device-preview device-iphone">${previewPhone(code, true)}<a class="device-store" href="${isSet(config.appStoreLink) ? esc(config.appStoreLink) : '#indir'}"${isSet(config.appStoreLink) ? ' ' + externalAttrs : ''}><img class="store-symbol appstore-symbol" src="/assets/img/stores/app-store-user.jpg" width="148" height="148" alt="" decoding="async"><span><strong>App Store</strong><small>${isSet(config.appStoreLink) ? (code === 'tr' ? 'İndir' : 'Download') : (code === 'tr' ? 'Yakında' : 'Coming soon')}</small></span></a></div>
       <div class="device-preview device-samsung">${previewPhone(code)}<div class="device-store device-store-soon"><img class="store-symbol googleplay-symbol" src="/assets/img/stores/google-play-user.png" width="158" height="148" alt="" decoding="async"><span><strong>Google Play</strong><small>${code === 'tr' ? 'Yakında' : 'Coming soon'}</small></span></div></div>
     </div>
   </div>

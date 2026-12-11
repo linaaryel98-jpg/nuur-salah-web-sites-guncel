@@ -10,7 +10,7 @@ export default {
   appName: 'Nuur Salah',
 
   // Gerçek uygulama dosyaları paylaşıldığında yerel yollarını ekleyin.
-  appIcon: '/assets/img/brand/nuur-salah-app-original.png',
+  appIcon: '/assets/img/brand/nuur-salah-app-original.webp',
   appIcons: {},
   copyright: '© 2026 Ömer Yolcu',
 
